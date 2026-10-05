@@ -7,6 +7,7 @@ import { useState } from "react";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
 const galleryItems = [
+  {img: "/image/press/news0.jpg",},
   {img: "/image/press/news1.jpg",},
   {img: "/image/press/news2.jpg",},
   {img: "/image/press/news3.jpg",},
