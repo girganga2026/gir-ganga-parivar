@@ -592,7 +592,7 @@ export default function Contact() {
                 },
                 {
                   icon: <FaLinkedinIn size={12} />,
-                  href: "https://in.linkedin.com/in/girganga-parivar-trust-450354287",
+                  href: "https://www.linkedin.com/company/girganga-parivar-trust-official/",
                   label: "LinkedIn",
                 },
                 {

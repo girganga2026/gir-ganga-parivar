@@ -67,7 +67,7 @@ export default function Footer() {
                   },
                   {
                     icon: <FaLinkedinIn size={13} />,
-                    href: "https://in.linkedin.com/in/girganga-parivar-trust-450354287",
+                    href: "https://www.linkedin.com/company/girganga-parivar-trust-official/",
                     label: "Twitter",
                   },
                   {

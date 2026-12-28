@@ -146,7 +146,7 @@ export default function Navbar() {
                 },
                 {
                   icon: <FaLinkedinIn size={11} />,
-                  href: "https://in.linkedin.com/in/girganga-parivar-trust-450354287",
+                  href: "https://www.linkedin.com/company/girganga-parivar-trust-official/",
                   label: "LinkedIn",
                 },
               ].map(({ icon, href, label }) => (
